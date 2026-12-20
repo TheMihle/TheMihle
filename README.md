@@ -1,7 +1,7 @@
 # Welcome to Mihle Profile 👋
 
 ### Languages/tools I have used
-[![My Skills](https://skillicons.dev/icons?i=java,kotlin,cs,js,html,css,bootstrap,py,git,github,docker,bash,powershell,linux,spring,maven,gradle,dotnet,go,azure,mysql,postgres,sqlite,pycharm,idea,androidstudio,matlab&perline=9))](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,kotlin,cs,js,html,css,bootstrap,py,git,github,docker,bash,powershell,linux,spring,maven,gradle,dotnet,go,azure,mysql,postgres,sqlite,pycharm,idea,androidstudio,matlab&perline=9)](https://skillicons.dev)
 
 ### Currently learning
 [To be updated]
