@@ -1,13 +1,15 @@
 # Welcome to Mihle Profile 👋
 
 ### Languages/tools I have used
-[![My Skills](https://skillicons.dev/icons?i=java,kotlin,cs,js,html,css,bootstrap,py,git,github,docker,bash,powershell,linux,spring,maven,gradle,dotnet,azure,mysql,postgres,sqlite,pycharm,idea,androidstudio,matlab&perline=9))](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,kotlin,cs,js,html,css,bootstrap,py,git,github,docker,bash,powershell,linux,spring,maven,gradle,dotnet,go,azure,mysql,postgres,sqlite,pycharm,idea,androidstudio,matlab&perline=9))](https://skillicons.dev)
 
 ### Currently learning
 [To be updated]
 
 ## Currently studying at University in Oslo (UiO) 
 ### Courses at UiO:
+* [IN4330 Efficient Parallel Programming](https://www.uio.no/studier/emner/matnat/ifi/IN4330/index-eng.html)
+* [IN4200 High-Performance Computing and Numerical Projects](https://www.uio.no/studier/emner/matnat/ifi/IN4200/index-eng.html)
 * [IN4120 Search Technology](https://www.uio.no/studier/emner/matnat/ifi/IN4120/index-eng.html)
 * [IN5170 Models of Concurrency](https://www.uio.no/studier/emner/matnat/ifi/IN5170/index-eng.html)
 * [IN5020 Distributed Systems](https://www.uio.no/studier/emner/matnat/ifi/IN5020/index-eng.html)
